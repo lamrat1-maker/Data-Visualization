@@ -1,1 +1,52 @@
-1\. What I have read ☐ I have read the fixed rules of the Learning Agreement. ☐ I have read the levels of use (Encouraged, Allowed, Restricted) for each phase: Find, Clean, Analyze, Visualize, Present. If you have a question or a concern, post it in the course forum. 2. The AI tools I plan to use One row for each tool and task. Use the tasks and the levels of the Learning Agreement. If you do not plan to use any generative AI, write: «I do not plan to use generative AI.» AI tool (and model, if known) Phase Task Level in the Learning Agreement 3. How I will keep track of my conversations The appendix needs a link to the full conversation for each of its rows, so decide now how you will keep your conversations: choose one or both. ☐ As links to the conversations ☐ As exports saved in my repository Science / Master Degree / Data Science \[FDS0… / Courses / A.A. 2026-2027 / 1st year Data Visualization / 02 · Lectures / Module 2 · Using AI / Module 2 · Exercise…  Unità didattica Data Visualization 2627-1-FDS02Q001-FDS02Q00102 SYLLABUS 26/12/2026, 18:16 2627-1-FDS02Q001-FDS02Q00102: Module 2 · Exercise 1: your personal statement on the use of AI | e-Learning - UNIMIB https://elearning.unimib.it/mod/page/view.php?id=1722585 1/2 Where in my repository: \_\_\_\_\_\_ Parts 4 and 5 come after the three parts of the video (pill M2.07). 4. What I commit to ☐ I will declare every use of AI in the Generative AI Usage appendix of my project work. ☐ I understand that the appendix is mandatory, even if I use no generative AI. ☐ I understand that the Learning Agreement may be revised during the course. 5. Comments on the levels (optional) You may comment on the levels of the Learning Agreement. Write your comments here, and post them in the course forum by the date given in the course announcements. \_\_\_\_\_\_ Date and version Name: \_\_\_\_\_\_ Date: \_\_\_\_\_\_ Version of the Learning Agreement that I read: \_\_\_\_\_\_ Link to my repository: \_\_\_\_\_\_
+# Personal Statement on the Use of AI
+
+## 1. What I have read
+
+- [x] I have read the fixed rules of the Learning Agreement.
+- [x] I have read the levels of use (**Encouraged**, **Allowed**, **Restricted**) for each phase:
+  - Find
+  - Clean
+  - Analyze
+  - Visualize
+  - Present.
+
+If you have a question or a concern, post it in the course forum.
+
+---
+
+## 2. The AI tools I plan to use
+
+One row for each tool and task. Use the tasks and the levels of the Learning Agreement. If you do not plan to use any generative AI, write: «I do not
+plan to use generative AI.»
+
+| AI tool (and model, if known) | Phase | Task | Level in the Learning Agreement |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+---
+
+## 3. How I will keep track of my conversations
+
+The appendix needs a link to the full conversation for each of its rows, so decide now how you will keep your conversations: choose one or both.
+
+- [x] As links to the conversations
+- [x] As exports saved in my repository
+- [x] Where in my repository: GITHUB
+
+---
+
+## 4. What I commit to
+
+- [x] I will declare every use of AI in the Generative AI Usage appendix of my project work.
+- [x] I understand that the appendix is mandatory, even if I use no generative AI.
+- [x] I understand that the Learning Agreement may be revised during the course.
+
+---
+
+## Date and version
+Name: Love Amrat
+Date: 27/12/2026
+Version of the Learning Agreement that I read: ______
+Link to my repository: (https://github.com/lamrat1-maker/Data-Visualization)
