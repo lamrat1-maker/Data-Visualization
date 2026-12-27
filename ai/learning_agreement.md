@@ -31,7 +31,7 @@ plan to use generative AI.»
 
 The appendix needs a link to the full conversation for each of its rows, so decide now how you will keep your conversations: choose one or both.
 
-- [] As links to the conversations
+- [ ] As links to the conversations
 - [x] As exports saved in my repository
 - [x] Where in my repository:  the folder `ai/conversations`
 
