@@ -46,7 +46,11 @@ The appendix needs a link to the full conversation for each of its rows, so deci
 ---
 
 ## Date and version
+
 Name: Love Amrat
+
 Date: 27/12/2026
+
 Version of the Learning Agreement that I read: ______
+
 Link to my repository: (https://github.com/lamrat1-maker/Data-Visualization)
