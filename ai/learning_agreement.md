@@ -46,10 +46,14 @@ No additional comments at this stage.
 
 ## Date and version
 
-Name: [Your name]
+Name: Love Amrat
+
+Student ID: 953163
+
+E-mail address: l.amrat1@campus.unimib.it
 
 Date: 27 December 2026
 
 Version of the Learning Agreement: Version 1, December 2026
 
-Repository: [Insert your GitHub repository link]
+Repository: https://github.com/lamrat1-maker/Data-Visualization
