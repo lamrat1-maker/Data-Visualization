@@ -12,11 +12,11 @@ Exercise 7 · Tests with several tools and libraries · Mandatory
 
 | Date | Tool or library (version, if known) | What I tried (chart and data) | Result (file or link) | Kept or dropped, and why |
 |---|---|---|---|---|
-| [DATE] | Python, matplotlib 3.10.6 | Q1: reviews per month, and the ten neighbourhoods with the biggest rise in February, from the reviews before cleaning | No image kept: replaced by tests 3 and 5 | Dropped: some reviews were counted more than once (26,105 in February 2026; 25,994 after cleaning) |
+| [28-12-2026] | Python, matplotlib 3.10.6 | Q1: reviews per month, and the ten neighbourhoods with the biggest rise in February, from the reviews before cleaning | No image kept: replaced by tests 3 and 5 | Dropped: some reviews were counted more than once (26,105 in February 2026; 25,994 after cleaning) |
 | [DATE] | Datawrapper (web app, free plan) | Q2: map of listings per 1,000 residents by neighbourhood, five equal steps | [ADD IMAGE] | Dropped: Duomo (113) stretches the scale, so most neighbourhoods have the same pale colour |
-| [DATE] | Python, matplotlib 3.10.6 | Q1: reviews per month, with February 2026 marked, from the clean reviews | `charts/chart1_monthly_reviews.png` | Kept: it shows the jump in the month of the Olympics (25,994 reviews in February 2026) |
-| [DATE] | Python, matplotlib 3.10.6 | Q1: change of each month on the same month of 2025, from the clean reviews | `charts/chart2_growth_vs_2025.png` | Kept: it compares February with the other months (14,639 to 25,994, +77.6%) |
-| [DATE] | Python, matplotlib 3.10.6 | Q1: bar chart of the ten neighbourhoods with the biggest rise in February, from the clean reviews | `charts/chart3_feb_change_by_nil.png` | Kept: it shows where the rise was biggest (Buenos Aires - Porta Venezia - Porta Monforte first, +1,158) |
+| [28-12-2026] | Python, matplotlib 3.10.6 | Q1: reviews per month, with February 2026 marked, from the clean reviews | `charts/chart1_monthly_reviews.png` | Kept: it shows the jump in the month of the Olympics (25,994 reviews in February 2026) |
+| [28-12-2026] | Python, matplotlib 3.10.6 | Q1: change of each month on the same month of 2025, from the clean reviews | `charts/chart2_growth_vs_2025.png` | Kept: it compares February with the other months (14,639 to 25,994, +77.6%) |
+| [28-12-2026] | Python, matplotlib 3.10.6 | Q1: bar chart of the ten neighbourhoods with the biggest rise in February, from the clean reviews | `charts/chart3_feb_change_by_nil.png` | Kept: it shows where the rise was biggest (Buenos Aires - Porta Venezia - Porta Monforte first, +1,158) |
 | [DATE] | Datawrapper (web app, free plan) | Q2: the same map as test 2, with steps at 5, 10, 20 and 40; the title says the message | [ADD IMAGE AND LINK] | Kept: the dark centre and the lighter edges are clear; Duomo is first with 113 |
 | [DATE] | Datawrapper (web app, free plan) | Q3: stacked bars of listings by host size (1, 2-5, 6+) and room type; whole flats in the strongest colour | [ADD IMAGE AND LINK] | Kept: it shows that whole flats from hosts with 6+ listings are the biggest group (10,359 of 25,338) |
 
