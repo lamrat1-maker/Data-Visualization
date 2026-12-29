@@ -21,9 +21,9 @@ plan to use generative AI.»
 
 | AI tool (and model, if known) | Phase | Task | Level in the Learning Agreement |
 |---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| ChatGPT (gpt-6, gpt-6-mini) | Analyze | Propose alternative questions, indicators or methods | Encouraged |
+| ChatGPT (gpt-6, gpt-6-mini) | Clean | Suggest cleaning steps | Allowed |
+| ChatGPT (gpt-6, gpt-6-mini) | Clean | Document my transformations | Encouraged |
 
 ---
 
