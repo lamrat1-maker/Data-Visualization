@@ -2,17 +2,17 @@
 
 Exercise 7 · Tests with several tools and libraries
 
-**Project work.** Airbnb in Milan around the 2026 Winter Olympics. Data: Inside Airbnb, Milan, 19 September 2026 (25,338 listings and their reviews), and the residents (ds27) and boundaries (ds964) of the neighbourhoods, from Comune di Milano. Questions: did Airbnb stays jump during the Olympics, and where (Q1); which neighbourhoods have the most listings per 1,000 residents (Q2); how many listings are whole flats run by hosts with lots of listings, and how many are locals renting out a spare room (Q3)?
+**Project work.** Airbnb in Milan around the 2026 Winter Olympics. Data: Inside Airbnb, Milan, 19 September 2026 (25,338 listings and their reviews) and the residents (ds27) and boundaries (ds964) of the neighbourhoods, from Comune di Milano. Questions: did Airbnb stays jump during the Olympics and where (Q1); which neighbourhoods have the most listings per 1,000 residents (Q2); how many listings are whole flats run by hosts with lots of listings and how many are locals renting out a spare room (Q3)?
 
-**Before uploading the data to an online tool.** Datawrapper: the data go to the service, and a chart is private until I publish it. I uploaded only totals by neighbourhood and by host size, with no personal data. I checked on its [FAQ](https://www.datawrapper.de/faq) and [pricing](https://www.datawrapper.de/pricing) pages what the free plan lets me export (a PNG, not an SVG or a PDF) on [DATE]. matplotlib runs on my computer, so nothing is uploaded.
+**Before uploading the data to an online tool.** Datawrapper: the data go to the service and a chart is private until I publish it. I uploaded only totals by neighbourhood and by host size, with no personal data. I checked on its [FAQ](https://www.datawrapper.de/faq) and [pricing](https://www.datawrapper.de/pricing) pages what the free plan lets me export (a PNG, not an SVG or a PDF) on 29-12-2026. matplotlib runs on my computer, so nothing is uploaded.
 
 **Where the results are.** Folder `exercises/charts/` of my repository. The code of tests 3, 4 and 5 is in `exercises/q1_reviews.ipynb`.
 
 ## The log
 
-| Date | Tool or library (version, if known) | What I tried (chart and data) | Result (file or link) | Kept or dropped, and why |
+| Date | Tool or library (version, if known) | What I tried (chart and data) | Result (file or link) | Kept or dropped and why |
 |---|---|---|---|---|
-| 28-12-2026 | Python, matplotlib 3.10.6 | Q1: reviews per month, and the ten neighbourhoods with the biggest rise in February, from the reviews before cleaning | No image kept: replaced by tests 3 and 5 | Dropped: some reviews were counted more than once (26,105 in February 2026; 25,994 after cleaning) |
+| 28-12-2026 | Python, matplotlib 3.10.6 | Q1: reviews per month and the ten neighbourhoods with the biggest rise in February, from the reviews before cleaning | No image kept: replaced by tests 3 and 5 | Dropped: some reviews were counted more than once (26,105 in February 2026; 25,994 after cleaning) |
 | 29-12-2026 | Datawrapper (web app, free plan) | Q2: map of listings per 1,000 residents by neighbourhood, five equal steps | `charts/test_q2_map_equal_steps.png` | Dropped: Duomo (113) stretches the scale, so most neighbourhoods have the same pale colour |
 | 28-12-2026 | Python, matplotlib 3.10.6 | Q1: reviews per month, with February 2026 marked, from the clean reviews | `charts/chart1_monthly_reviews.png` | Kept: it shows the jump in the month of the Olympics (25,994 reviews in February 2026) |
 | 28-12-2026 | Python, matplotlib 3.10.6 | Q1: change of each month on the same month of 2025, from the clean reviews | `charts/chart2_growth_vs_2025.png` | Kept: it compares February with the other months (14,639 to 25,994, +77.6%) |
