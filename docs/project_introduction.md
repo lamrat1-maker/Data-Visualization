@@ -1,7 +1,7 @@
 # Project Introduction
 
 ## Project title
-Olympic February: Milan's Airbnb Activity Around the Milano-Cortina 2026 Winter Olympics
+Airbnb in Milan around the 2026 Winter Olympics
 
 ## Background
 
