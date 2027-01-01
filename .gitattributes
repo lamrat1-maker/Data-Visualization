@@ -2,3 +2,4 @@ raw/reviews.csv.gz filter=lfs diff=lfs merge=lfs -text
 exercises/exercise_04/data/clean/reviews-v2.csv.gz filter=lfs diff=lfs merge=lfs -text
 *.csv.gz filter=lfs diff=lfs merge=lfs -text
 raw/ds27_pop_sto_quartiere.csv filter=lfs diff=lfs merge=lfs -text
+exercises/data/clean/reviews-v2.csv.gz filter=lfs diff=lfs merge=lfs -text
