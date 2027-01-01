@@ -18,15 +18,17 @@ This project uses Airbnb reviews as an indicator of accommodation activity. It a
 
 ### Q1: Olympic-period activity
 
-Did the Milano-Cortina Winter Olympics bring a spike in Airbnb activity in Milan, and which neighbourhoods experienced the biggest increase?
+Did Airbnb stays in Milan jump during the Milano-Cortina Winter Olympics 2026 and which neighbourhoods saw the biggest rise?
 
 ### Q2: Geographical distribution
 
-Which Milan neighbourhoods have the most Airbnb listings per 1,000 residents?
+Which parts of Milan have the most Airbnb listings for every 1,000 people who live there?
 
 ### Q3: Host concentration
 
-How much of Milan's Airbnb supply consists of entire homes operated by hosts with multiple listings?
+How many of Milan's Airbnbs are whole flats run by hosts with lots of listings and how many are locals renting out a spare room?
+
+"Lots of listings" means 6 or more.
 
 ## 4. Data requirements
 
@@ -51,4 +53,4 @@ The results should therefore be interpreted in the context of the available data
 
 The geographical scope is the municipality of Milan.
 
-The temporal focus is the period surrounding February 2026, with comparisons against corresponding months in 2025 where appropriate.
+The temporal focus is February 2026, compared with February 2025. Monthly reviews from January 2023 to August 2026 show the usual seasonal pattern. The listings are from one snapshot, dated 19 September 2026.
