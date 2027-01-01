@@ -51,6 +51,6 @@ Name: Love Amrat
 
 Date: 27/12/2026
 
-Version of the Learning Agreement that I read: ______
+Version of the Learning Agreement that I read: The version on the course page
 
 Link to my repository: (https://github.com/lamrat1-maker/Data-Visualization)
