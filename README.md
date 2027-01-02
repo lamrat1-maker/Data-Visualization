@@ -76,4 +76,4 @@ Charts 4 and 5 are made in Datawrapper with the tables `q2_listings_per_1000.csv
 
 ## Licence
 
-This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Data: Inside Airbnb and Comune di Milano, CC BY 4.0.
+My charts, texts and notebooks are licensed under [CC BY 4.0](LICENSE). The data belong to Inside Airbnb and Comune di Milano, who publish them under CC BY 4.0.
