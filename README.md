@@ -51,21 +51,67 @@ To run the notebooks, download these files and save them in `raw/`:
 
 ## How to run
 
-Python 3.13. Install the libraries:
-
+You need Python 3.13 and about 1 GB of free space. The commands are for Windows PowerShell.
+ 
+**1. Get the repository**
+ 
+```powershell
+git clone https://github.com/lamrat1-maker/Data-Visualization.git
+cd Data-Visualization
 ```
-pip install pandas numpy matplotlib shapely folium notebook
+ 
+Without Git: on GitHub choose **Code > Download ZIP**, unzip it and open PowerShell in that folder.
+ 
+**2. Download the data and save them in `raw/`**
+ 
+| File | Where |
+|---|---|
+| `listings.csv.gz` and `reviews.csv.gz` | [Inside Airbnb](https://insideairbnb.com/get-the-data/), Milan, 19 September 2026, detailed data. Do not unzip them |
+| `ds27_pop_sto_quartiere.csv` | [ds27 page](https://dati.comune.milano.it/dataset/ds27-popolazione-residenti-cittadinanza-quartiere-serie-storica), CSV file. Unzip it |
+| `ds964_nil_wm.geojson` | [ds964 page](https://dati.comune.milano.it/dataset/ds964-nil-vigenti-pgt-2030), GeoJSON file |
+ 
+Keep these file names. The notebooks look for them.
+ 
+**3. Install the libraries**
+ 
+```powershell
+python -m pip install pandas numpy matplotlib shapely folium notebook
 ```
-
-Run the notebooks from the `exercises/` folder in this order:
-
-1. `01_look.ipynb`, `02_clean.ipynb`, `03_clean_review.ipynb`: look at the data and clean them
-2. `04_check_map.ipynb`, `05_check_borders.ipynb`: check the neighbourhoods
-3. `q1_reviews.ipynb`, `q2_listings_per_1000.ipynb`, `q3_hosts.ipynb`: answer the three questions
-4. `11_accessibility_check.ipynb`: check the colours of the charts
-
-Charts 4 and 5 are made in Datawrapper with the tables `q2_listings_per_1000.csv` and `q3_room_type_by_host_size.csv` in `exercises/charts/`.
-
+ 
+**4. Open the notebooks from the `exercises/` folder**
+ 
+```powershell
+cd exercises
+python -m notebook
+```
+ 
+**5. Run them in this order, with Run All**
+ 
+| | Notebook | What it does | What you should see |
+|---|---|---|---|
+| 1 | `01_look.ipynb` | Looks at the original data | 25,338 listings |
+| 2 | `02_clean.ipynb` | Cleans the listings | 25,338 listings with a current neighbourhood |
+| 3 | `03_clean_review.ipynb` | Counts each review once. It can take a few minutes | 3,637 rows removed, 1,167,891 left |
+| 4 | `04_check_map.ipynb` | Puts 20 listings on a map | `cleaning/check-map.html` |
+| 5 | `05_check_borders.ipynb` | Measures the distance from the borders | All listings inside their neighbourhood |
+| 6 | `q1_reviews.ipynb` | Answers Q1 and makes charts 1, 2 and 3 | February: 14,639 to 25,994 reviews, +77.6% |
+| 7 | `q2_listings_per_1000.ipynb` | Answers Q2 | Duomo: 113.1 |
+| 8 | `q3_hosts.ipynb` | Answers Q3 | 10,359 whole flats, 40.9% |
+| 9 | `11_accessibility_check.ipynb` | Checks the colours of the five charts | `charts/colourblind_check.png` |
+ 
+The notebooks save their results in `exercises/charts/`, `exercises/cleaning/` and `exercises/data/clean/`.
+ 
+**6. Charts 4 and 5**
+ 
+They are made in [Datawrapper](https://www.datawrapper.de/), not in Python.
+ 
+- Chart 4: a choropleth map with `raw/ds964_nil_wm.geojson` and `exercises/charts/q2_listings_per_1000.csv`. The key is `ID_NIL` in the map and `id_nil` in the table. The colour steps are 5, 10, 20 and 40.
+- Chart 5: stacked bars with `exercises/charts/q3_room_type_by_host_size.csv`. Hotel rooms and shared rooms are added together.
+ 
+**If something does not work**
+ 
+- `No such file`: the notebook is not running from `exercises/` or a file is missing in `raw/`.
+- `name 'r' is not defined`: a cell was run alone. Restart the notebook and choose Run All.
 ## Limits
 
 - Reviews are not stays. Not every guest writes a review.
