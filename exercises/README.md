@@ -10,7 +10,6 @@ The evidence of the exercises and the code of the analysis. Run the notebooks in
 | `04_check_map.ipynb` | Exercise 4. Puts 20 random listings on a map to check their neighbourhood. |
 | `05_check_borders.ipynb` | Exercise 4. Measures the distance of each listing from the border of its neighbourhood. |
 | `q1_reviews.ipynb` | Q1. Reviews per month, growth on 2025 and neighbourhoods. Makes charts 1, 2 and 3. |
-| `q1_charts.ipynb` | Q1. Earlier version of the code of charts 1, 2 and 3. Replaced by `q1_reviews.ipynb`. |
 | `q2_listings_per_1000.ipynb` | Q2. Calculates the listings per 1,000 residents in each neighbourhood. Makes the data of chart 4. |
 | `q3_hosts.ipynb` | Q3. Counts the listings by host size and room type. Makes the data of chart 5. |
 | `11_accessibility_check.ipynb` | Exercise 11. Measures the contrast of the colours and simulates colour-blindness on the five charts. |
